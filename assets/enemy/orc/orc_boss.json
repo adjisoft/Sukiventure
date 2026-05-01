@@ -1,0 +1,90 @@
+{
+  "id": "orc_boss",
+  "displayName": "Orc Warlord",
+  "controller": "boss_melee",
+  "moveSpeed": 70.0,
+  "maxHp": 240,
+  "contactDamage": 18,
+  "attackRange": 30.0,
+  "attackCooldown": 0.95,
+  "attackWindup": 0.22,
+  "hitStunDuration": 0.24,
+  "invulnerabilityDuration": 0.2,
+  "drawScale": 1.0,
+  "hitbox": {
+    "width": 22.0,
+    "height": 18.0
+  },
+  "animations": {
+    "idle": {
+      "texture": "Orc1_idle/orc1_idle_full.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "rowsByDirection": {
+        "down": 0,
+        "up": 1,
+        "left": 2,
+        "right": 3
+      }
+    },
+    "run": {
+      "texture": "Orc1_run/orc1_run_full.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8,
+      "fps": 12,
+      "loop": true,
+      "rowsByDirection": {
+        "down": 0,
+        "up": 1,
+        "left": 2,
+        "right": 3
+      }
+    },
+    "attack": {
+      "texture": "Orc1_attack/orc1_attack_full.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8,
+      "fps": 14,
+      "loop": false,
+      "rowsByDirection": {
+        "down": 0,
+        "up": 1,
+        "left": 2,
+        "right": 3
+      }
+    },
+    "hurt": {
+      "texture": "Orc1_hurt/orc1_hurt_full.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 6,
+      "fps": 14,
+      "loop": false,
+      "rowsByDirection": {
+        "down": 0,
+        "up": 1,
+        "left": 2,
+        "right": 3
+      }
+    },
+    "death": {
+      "texture": "Orc1_death/orc1_death_full.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 8,
+      "fps": 10,
+      "loop": false,
+      "rowsByDirection": {
+        "down": 0,
+        "up": 1,
+        "left": 2,
+        "right": 3
+      }
+    }
+  }
+}

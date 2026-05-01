@@ -1,0 +1,30 @@
+{
+  "id": "forest",
+  "name": "Forest Arena",
+  "tmx": "forest.tmx",
+  "tileSize": 16,
+  "blockingLayers": [
+    "Decor",
+    "Mountain",
+    "Tree",
+    "Lake"
+  ],
+  "playerSpawn": {
+    "unitId": "hero",
+    "position": {
+      "x": 480.0,
+      "y": 288.0
+    },
+    "facing": "down"
+  },
+  "units": [
+    {
+      "unitId": "orc_boss",
+      "position": {
+        "x": 672.0,
+        "y": 288.0
+      },
+      "facing": "left"
+    }
+  ]
+}

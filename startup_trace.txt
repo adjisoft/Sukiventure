@@ -1,0 +1,18 @@
+LoadWorld begin: forest
+ParseWorld: load TMX
+ParseWorld: tilesets loaded
+ParseWorld: before layer Dirt
+ParseWorld: after ParseChunks Dirt
+ParseWorld: before layer Grass
+ParseWorld: after ParseChunks Grass
+ParseWorld: before layer Decor
+ParseWorld: after ParseChunks Decor
+ParseWorld: before layer Lake
+ParseWorld: after ParseChunks Lake
+ParseWorld: before layer Mountain
+ParseWorld: after ParseChunks Mountain
+ParseWorld: before layer Tree
+ParseWorld: after ParseChunks Tree
+ParseWorld: bounds computed
+ParseWorld: finished
+LoadWorld success

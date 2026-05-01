@@ -1,0 +1,7 @@
+{
+  "id": "core_player_pack",
+  "kind": "player",
+  "definitions": [
+    "player.json"
+  ]
+}

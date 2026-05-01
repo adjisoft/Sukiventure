@@ -1,0 +1,7 @@
+{
+  "id": "orc_pack",
+  "kind": "enemy",
+  "definitions": [
+    "orc_boss.json"
+  ]
+}

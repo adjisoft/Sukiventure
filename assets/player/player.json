@@ -1,0 +1,72 @@
+{
+  "id": "hero",
+  "displayName": "Suki",
+  "controller": "player",
+  "moveSpeed": 115.0,
+  "maxHp": 120,
+  "contactDamage": 20,
+  "attackRange": 26.0,
+  "attackCooldown": 0.4,
+  "attackWindup": 0.16,
+  "hitStunDuration": 0.18,
+  "invulnerabilityDuration": 0.45,
+  "drawScale": 1.0,
+  "hitbox": {
+    "width": 18.0,
+    "height": 14.0
+  },
+  "animations": {
+    "idle": {
+      "frameWidth": 96,
+      "frameHeight": 80,
+      "frames": 8,
+      "fps": 12,
+      "loop": true,
+      "directionalTextures": {
+        "down": "IDLE/idle_down.png",
+        "up": "IDLE/idle_up.png",
+        "left": "IDLE/idle_left.png",
+        "right": "IDLE/idle_right.png"
+      }
+    },
+    "run": {
+      "frameWidth": 96,
+      "frameHeight": 80,
+      "frames": 8,
+      "fps": 18,
+      "loop": true,
+      "directionalTextures": {
+        "down": "RUN/run_down.png",
+        "up": "RUN/run_up.png",
+        "left": "RUN/run_left.png",
+        "right": "RUN/run_right.png"
+      }
+    },
+    "attack1": {
+      "frameWidth": 96,
+      "frameHeight": 80,
+      "frames": 8,
+      "fps": 20,
+      "loop": false,
+      "directionalTextures": {
+        "down": "ATTACK_1/attack1_down.png",
+        "up": "ATTACK_1/attack1_up.png",
+        "left": "ATTACK_1/attack1_left.png",
+        "right": "ATTACK_1/attack1_right.png"
+      }
+    },
+    "attack2": {
+      "frameWidth": 96,
+      "frameHeight": 80,
+      "frames": 8,
+      "fps": 20,
+      "loop": false,
+      "directionalTextures": {
+        "down": "ATTACK_2/attack2_down.png",
+        "up": "ATTACK_2/attack2_up.png",
+        "left": "ATTACK_2/attack2_left.png",
+        "right": "ATTACK_2/attack2_right.png"
+      }
+    }
+  }
+}
